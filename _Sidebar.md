@@ -1,10 +1,10 @@
 - Introduction:
-    - [State Management 101](/docs/State Management 101.md).
-    - [Form Validation 101](/docs/Form Validation 101.md)
+    - [State Management 101]
+    - [Form Validation 101]
 - Advanced topics:
-    - [Managing Complex State](/docs/Advanced State Management.md)
-    - [Data Binding Guide](/docs/Advanced Performance Topics.md)
-    - [Performance Optimizations](/docs/Advanced Performance Topics.md)
+    - [Managing Complex State]
+    - [Data Binding Guide]
+    - [Performance Optimizations]
 - Intergations:
-    - [Using jQuery plugins](/docs/Using jQuery Plugins.md)
-    - [Integration with Backbone Views](/docs/Integration with Backbone.md)
+    - [Using jQuery plugins]
+    - [Integration with Backbone Views]
