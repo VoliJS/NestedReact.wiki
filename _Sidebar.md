@@ -1,5 +1,5 @@
 - Introduction:
-    - [State Management 101]
+    - [[State Management 101]]
     - [Form Validation 101]
 - Advanced topics:
     - [Managing Complex State]
